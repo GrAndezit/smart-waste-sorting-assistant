@@ -1,0 +1,8 @@
+,Electronics,Glass,Metal,Municipal_waste,Organic_waste,Paper,Plastic
+Electronics,5,0,0,0,0,0,3
+Glass,0,6,0,0,0,0,2
+Metal,0,0,3,2,2,0,1
+Municipal_waste,0,2,0,2,0,0,4
+Organic_waste,0,0,0,2,5,0,1
+Paper,1,0,0,1,1,0,5
+Plastic,0,0,0,0,1,0,7

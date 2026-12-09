@@ -1,0 +1,9 @@
+label,stress,test,train,validation,All
+Electronics,8,48,37,54,147
+Glass,8,61,151,19,239
+Metal,8,55,156,47,266
+Municipal_waste,8,15,149,75,247
+Organic_waste,8,37,110,14,169
+Paper,8,40,32,93,173
+Plastic,8,95,151,85,339
+All,56,351,786,387,1580
