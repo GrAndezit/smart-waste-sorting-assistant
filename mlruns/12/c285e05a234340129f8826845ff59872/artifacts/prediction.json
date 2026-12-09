@@ -1,0 +1,34 @@
+{
+  "predicted_class": "Plastic",
+  "final_output": "UNSURE",
+  "confidence": 0.41408488154411316,
+  "threshold": 0.75,
+  "accepted": false,
+  "top3": [
+    {
+      "class": "Plastic",
+      "confidence": 0.41408488154411316
+    },
+    {
+      "class": "Municipal_waste",
+      "confidence": 0.2982693314552307
+    },
+    {
+      "class": "Electronics",
+      "confidence": 0.19705930352210999
+    }
+  ],
+  "probabilities": {
+    "Electronics": 0.19705930352210999,
+    "Glass": 0.03505615517497063,
+    "Metal": 0.04685013368725777,
+    "Municipal_waste": 0.2982693314552307,
+    "Organic_waste": 0.0009149063844233751,
+    "Paper": 0.007765261456370354,
+    "Plastic": 0.41408488154411316
+  },
+  "preprocessing_ms": 12.487000087276101,
+  "inference_ms": 9.322999976575375,
+  "total_ms": 21.947800065390766,
+  "timestamp": "2026-12-09T17:31:29.060195+02:00"
+}

@@ -1,0 +1,5 @@
+model,split,agreement_with_pytorch
+ONNX_FP32,test,1.0
+ONNX_INT8,test,0.4045584045584046
+ONNX_FP32,stress,1.0
+ONNX_INT8,stress,0.23214285714285715

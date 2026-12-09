@@ -1,0 +1,33 @@
+{
+    "architecture": "EfficientNet-B0",
+    "classes": [
+        "Electronics",
+        "Glass",
+        "Metal",
+        "Municipal_waste",
+        "Organic_waste",
+        "Paper",
+        "Plastic"
+    ],
+    "image_size": 224,
+    "input_name": "images",
+    "output_name": "logits",
+    "output_type": "logits",
+    "confidence_threshold": 0.65,
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "fp32_model": "final_model_fp32.onnx",
+    "int8_model": "final_model_int8.onnx",
+    "model_seed": 2026,
+    "model_epoch": 12
+}
