@@ -16,7 +16,7 @@ The recorded environment used CUDA 12.8 PyTorch wheels for training. CPU inferen
 
 `data/metadata.csv` defines 786 training, 387 validation, 351 test, and 56 stress images across Electronics, Glass, Metal, Municipal_waste, Organic_waste, Paper, and Plastic. Main splits are assigned by collection team. The stress set is separate but shares a collection team with part of training.
 
-Metadata and the training/validation cache are included. These commands regenerate files, so run them only when intentionally rebuilding artifacts:
+Metadata and the validation cache are included; the larger training image cache is excluded from GitHub. Training also loads images directly when a cache is absent. These commands regenerate files, so run them only when intentionally rebuilding artifacts:
 
 ```powershell
 python scripts/validate_dataset.py
